@@ -1,0 +1,11 @@
+name: flash_crash
+paths: 1024
+steps: 180
+step_seconds: 1
+volatility_multiplier: 5.0
+liquidity_multiplier: 0.10
+drift_shift: -0.12
+jump_probability: 0.010
+jump_mean: -0.015
+jump_std: 0.012
+seed: 4096

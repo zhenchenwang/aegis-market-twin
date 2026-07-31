@@ -1,0 +1,11 @@
+name: volatility_spike
+paths: 1024
+steps: 300
+step_seconds: 1
+volatility_multiplier: 3.0
+liquidity_multiplier: 0.70
+drift_shift: -0.01
+jump_probability: 0.003
+jump_mean: 0.0
+jump_std: 0.006
+seed: 2048

@@ -1,0 +1,14 @@
+device: auto
+
+market_state:
+  mid_price: 100.0
+  annualised_volatility: 0.25
+  bid_ask_spread_bps: 2.0
+  available_liquidity: 50000.0
+  order_imbalance: 0.10
+  annualised_drift: 0.00
+
+order:
+  quantity: 25000.0
+  side: buy
+  participation_limit: 0.20

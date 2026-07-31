@@ -1,0 +1,11 @@
+name: base_case
+paths: 512
+steps: 300
+step_seconds: 1
+volatility_multiplier: 1.0
+liquidity_multiplier: 1.0
+drift_shift: 0.0
+jump_probability: 0.0
+jump_mean: 0.0
+jump_std: 0.0
+seed: 42

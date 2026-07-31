@@ -1,0 +1,11 @@
+name: liquidity_shock
+paths: 512
+steps: 300
+step_seconds: 1
+volatility_multiplier: 1.5
+liquidity_multiplier: 0.25
+drift_shift: -0.02
+jump_probability: 0.002
+jump_mean: -0.002
+jump_std: 0.004
+seed: 1024
